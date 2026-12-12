@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Target Name="PrepareLab" BeforeTargets="PrepareForBuild">
+    <MakeDir Directories="$(OutDir)D3D12;$(IntDir)" />
+    <Exec Command="call &quot;$(LabRoot)Tools\BuildDeps.cmd&quot; $(Configuration) &quot;$(VSInstallDir).&quot; &quot;$(IntDir)tex&quot;" />
+    <Exec Command="powershell -NoProfile -ExecutionPolicy Bypass -File &quot;$(LabRoot)Tools\Compile.ps1&quot; -Compiler &quot;$(DXC)&quot; -Output &quot;$(OutDir).&quot;" />
+    <Copy SourceFiles="$(SDK)bin\x64\D3D12Core.dll;$(SDK)bin\x64\D3D12SDKLayers.dll" DestinationFolder="$(OutDir)D3D12" SkipUnchangedFiles="true" />
+  </Target>
+</Project>

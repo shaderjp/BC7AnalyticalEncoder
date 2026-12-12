@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files"><UniqueIdentifier>{920B02FA-4D24-43D6-BC79-60FABE127A01}</UniqueIdentifier></Filter>
+    <Filter Include="Header Files"><UniqueIdentifier>{920B02FA-4D24-43D6-BC79-60FABE127A11}</UniqueIdentifier></Filter>
+    <Filter Include="Shaders"><UniqueIdentifier>{920B02FA-4D24-43D6-BC79-60FABE127A21}</UniqueIdentifier></Filter>
+    <Filter Include="Build Scripts"><UniqueIdentifier>{920B02FA-4D24-43D6-BC79-60FABE127A31}</UniqueIdentifier></Filter>
+    <Filter Include="Resource Files"><UniqueIdentifier>{920B02FA-4D24-43D6-BC79-60FABE127A41}</UniqueIdentifier></Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Source\Main.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="Source\Gpu.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="Source\Viewer.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="Source\Codec.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="ThirdParty\basis_universal\transcoder\basisu_transcoder.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClInclude Include="Source\Lab.h"><Filter>Header Files</Filter></ClInclude>
+    <None Include="Shaders\BC7F\Encoder.hlsl"><Filter>Shaders</Filter></None>
+    <None Include="Shaders\BC7F\Tables.hlsli"><Filter>Shaders</Filter></None>
+    <None Include="Shaders\DirectXTex\BC7Encode.hlsl"><Filter>Shaders</Filter></None>
+    <None Include="Shaders\Visualization\Decode.hlsl"><Filter>Shaders</Filter></None>
+    <None Include="Tools\Lab.props"><Filter>Build Scripts</Filter></None>
+    <None Include="Tools\Lab.targets"><Filter>Build Scripts</Filter></None>
+    <None Include="Tools\TestCLI.ps1"><Filter>Build Scripts</Filter></None>
+    <None Include="packages.config"><Filter>Build Scripts</Filter></None>
+    <None Include="Tools\BuildDeps.cmd"><Filter>Build Scripts</Filter></None>
+    <None Include="Tools\Compile.ps1"><Filter>Build Scripts</Filter></None>
+    <None Include="Tools\ValidateProjects.ps1"><Filter>Build Scripts</Filter></None>
+    <None Include="Tools\Report.ps1"><Filter>Build Scripts</Filter></None>
+    <None Include="Tools\TestWindow.ps1"><Filter>Build Scripts</Filter></None>
+    <None Include="Assets\mountain.jpg"><Filter>Resource Files</Filter></None>
+    <None Include="Assets\wood.png"><Filter>Resource Files</Filter></None>
+    <None Include="Assets\normal.png"><Filter>Resource Files</Filter></None>
+    <None Include="Assets\orm.png"><Filter>Resource Files</Filter></None>
+    <None Include="Assets\README.md"><Filter>Resource Files</Filter></None>
+    <None Include="README.md"><Filter>Resource Files</Filter></None>
+    <None Include="Docs\Verification.md"><Filter>Resource Files</Filter></None>
+  </ItemGroup>
+</Project>

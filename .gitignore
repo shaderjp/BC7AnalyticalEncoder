@@ -66,3 +66,11 @@ vcpkg_installed/
 # test output & cache
 Testing/
 .cache/
+
+# Visual Studio and local runs
+.vs/
+bin/
+obj/
+packages/
+*.user
+Results/local/

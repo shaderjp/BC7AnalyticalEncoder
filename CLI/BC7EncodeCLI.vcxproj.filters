@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files"><UniqueIdentifier>{6A90BD0D-B5BD-4D0F-9EAF-604B4544E301}</UniqueIdentifier></Filter>
+    <Filter Include="Header Files"><UniqueIdentifier>{6A90BD0D-B5BD-4D0F-9EAF-604B4544E311}</UniqueIdentifier></Filter>
+    <Filter Include="Shaders"><UniqueIdentifier>{6A90BD0D-B5BD-4D0F-9EAF-604B4544E321}</UniqueIdentifier></Filter>
+    <Filter Include="Build Scripts"><UniqueIdentifier>{6A90BD0D-B5BD-4D0F-9EAF-604B4544E331}</UniqueIdentifier></Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Encode.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="..\Source\Gpu.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="..\Source\Codec.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="..\ThirdParty\basis_universal\transcoder\basisu_transcoder.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClInclude Include="..\Source\Lab.h"><Filter>Header Files</Filter></ClInclude>
+    <None Include="..\Shaders\BC7F\Encoder.hlsl"><Filter>Shaders</Filter></None>
+    <None Include="..\Shaders\BC7F\Tables.hlsli"><Filter>Shaders</Filter></None>
+    <None Include="..\Shaders\DirectXTex\BC7Encode.hlsl"><Filter>Shaders</Filter></None>
+    <None Include="..\Shaders\Visualization\Decode.hlsl"><Filter>Shaders</Filter></None>
+    <None Include="..\Tools\Lab.props"><Filter>Build Scripts</Filter></None>
+    <None Include="..\Tools\Lab.targets"><Filter>Build Scripts</Filter></None>
+    <None Include="..\Tools\TestCLI.ps1"><Filter>Build Scripts</Filter></None>
+    <None Include="packages.config"><Filter>Build Scripts</Filter></None>
+    <None Include="..\Tools\BuildDeps.cmd"><Filter>Build Scripts</Filter></None>
+    <None Include="..\Tools\Compile.ps1"><Filter>Build Scripts</Filter></None>
+    <None Include="..\Tools\ValidateProjects.ps1"><Filter>Build Scripts</Filter></None>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,37 @@
+NVIDIA GeForce RTX 4070 32.0.16.2147
+stress bc7f mode 441/1024 bytes 2 PSNR 16.273 ref 15.021
+stress partial mode 678/1024 bytes 4 PSNR 16.339 ref 15.305
+stress quick mode 1024/1024 bytes 1024 PSNR 15.161 ref 15.161
+stress default mode 1024/1024 bytes 1024 PSNR 15.161 ref 15.161
+stress full mode 1024/1024 bytes 1024 PSNR 15.167 ref 15.167
+synth bc7f mode 506/1024 bytes 71 PSNR 23.483 ref 22.557
+synth partial mode 367/1024 bytes 72 PSNR 23.548 ref 23.353
+synth quick mode 1024/1024 bytes 1024 PSNR 22.248 ref 22.248
+synth default mode 1024/1024 bytes 1024 PSNR 22.251 ref 22.251
+synth full mode 1024/1024 bytes 1024 PSNR 22.279 ref 22.279
+wood bc7f mode 1024/1024 bytes 26 PSNR 51.344 ref 53.944
+wood partial mode 1023/1024 bytes 29 PSNR 51.344 ref 53.874
+wood quick mode 1024/1024 bytes 1024 PSNR 53.957 ref 53.957
+wood default mode 1024/1024 bytes 1024 PSNR 54.271 ref 54.271
+wood full mode 1024/1024 bytes 1024 PSNR 54.271 ref 54.271
+alpha bc7f mode 725/1024 bytes 275 PSNR 38.965 ref 42.843
+alpha partial mode 638/1024 bytes 319 PSNR 39.190 ref 43.005
+alpha quick mode 1024/1024 bytes 1024 PSNR 42.015 ref 42.015
+alpha default mode 1024/1024 bytes 1024 PSNR 42.129 ref 42.129
+alpha full mode 1024/1024 bytes 1024 PSNR 42.129 ref 42.129
+normal bc7f mode 1024/1024 bytes 145 PSNR 53.426 ref 53.668
+normal partial mode 968/1024 bytes 125 PSNR 53.513 ref 53.671
+normal quick mode 1024/1024 bytes 1024 PSNR 53.206 ref 53.206
+normal default mode 1024/1024 bytes 1024 PSNR 53.926 ref 53.926
+normal full mode 1024/1024 bytes 1024 PSNR 53.926 ref 53.926
+orm bc7f mode 727/1024 bytes 130 PSNR 48.326 ref 47.812
+orm partial mode 548/1024 bytes 114 PSNR 48.903 ref 49.866
+orm quick mode 1024/1024 bytes 1024 PSNR 39.303 ref 39.303
+orm default mode 1024/1024 bytes 1024 PSNR 44.966 ref 44.966
+orm full mode 1024/1024 bytes 1024 PSNR 52.039 ref 52.039
+photo bc7f mode 979/1024 bytes 202 PSNR 43.385 ref 43.409
+photo partial mode 865/1024 bytes 219 PSNR 43.501 ref 43.597
+photo quick mode 1024/1024 bytes 1024 PSNR 41.555 ref 41.555
+photo default mode 1024/1024 bytes 1024 PSNR 44.008 ref 44.008
+photo full mode 1024/1024 bytes 1024 PSNR 44.058 ref 44.058
+All validation cases passed.

@@ -1,0 +1,6 @@
+[submodule "ThirdParty/DirectXTex"]
+	path = ThirdParty/DirectXTex
+	url = https://github.com/microsoft/DirectXTex.git
+[submodule "ThirdParty/basis_universal"]
+	path = ThirdParty/basis_universal
+	url = https://github.com/BinomialLLC/basis_universal.git

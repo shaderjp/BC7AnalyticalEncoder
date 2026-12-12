@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64"><Configuration>Debug</Configuration><Platform>x64</Platform></ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64"><Configuration>Release</Configuration><Platform>x64</Platform></ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{E95A0976-3D92-4469-AFFC-30DA079B7B21}</ProjectGuid>
+    <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
+    <SampleClientWidth>1920</SampleClientWidth><SampleClientHeight>1080</SampleClientHeight>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+    <UseDebugLibraries Condition="'$(Configuration)'=='Debug'">true</UseDebugLibraries>
+    <UseDebugLibraries Condition="'$(Configuration)'=='Release'">false</UseDebugLibraries>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <Import Project="Tools\Lab.props" />
+  <ItemGroup>
+    <ClCompile Include="Source\Main.cpp" />
+    <ClCompile Include="Source\Gpu.cpp" />
+    <ClCompile Include="Source\Viewer.cpp" />
+    <ClCompile Include="Source\Codec.cpp" />
+    <ClCompile Include="ThirdParty\basis_universal\transcoder\basisu_transcoder.cpp"><WarningLevel>TurnOffAllWarnings</WarningLevel></ClCompile>
+    <ClInclude Include="Source\Lab.h" />
+    <None Include="Shaders\BC7F\Encoder.hlsl" />
+    <None Include="Shaders\BC7F\Tables.hlsli" />
+    <None Include="Shaders\DirectXTex\BC7Encode.hlsl" />
+    <None Include="Shaders\Visualization\Decode.hlsl" />
+    <None Include="Tools\Lab.props" />
+    <None Include="Tools\Lab.targets" />
+    <None Include="Tools\TestCLI.ps1" />
+    <None Include="packages.config" />
+    <None Include="Tools\BuildDeps.cmd" />
+    <None Include="Tools\Compile.ps1" />
+    <None Include="Tools\ValidateProjects.ps1" />
+    <None Include="Tools\Report.ps1" />
+    <None Include="Tools\TestWindow.ps1" />
+    <None Include="Assets\mountain.jpg" />
+    <None Include="Assets\wood.png" />
+    <None Include="Assets\normal.png" />
+    <None Include="Assets\orm.png" />
+    <None Include="Assets\README.md" />
+    <None Include="README.md" />
+    <None Include="Docs\Verification.md" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <Import Project="Tools\Lab.targets" />
+</Project>
